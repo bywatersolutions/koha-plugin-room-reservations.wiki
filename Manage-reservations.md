@@ -1,0 +1,1 @@
+Managing pre-existing reservations can be done by going to `Run tool > Manage reservations`. Select the reservation to delete, select **Delete** from the dropdown menu and click Submit.
