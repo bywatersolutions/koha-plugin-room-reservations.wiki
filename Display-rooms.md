@@ -1,0 +1,1 @@
+To view a list of the currently configured rooms navigate to `Configure > Display rooms`.
