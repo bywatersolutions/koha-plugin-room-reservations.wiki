@@ -1,0 +1,5 @@
+The plugin allows for restricting the length of time allowed per reservation between `00:00` and `23:59` in half hour increments. To access this restriction, navigate to `Configure > OPAC max time`. To set the restriction, set the hours/minutes values greater than `00:00` and click **Add restriction**. Behind the scenes, the plugin converts the entered time into minutes which is listed next to _Current max time_. To unset/remove the time restriction, set max time to `00 hours 00 minutes` and click **Add restriction**.
+
+Use case: If patrons are only allowed to use a room or space for a maximum of 3 hours, set the max time to `3 hours` and when patrons go to reserve from the OPAC and select a time range greater than 3 hours (for example, 1 PM to 6 PM) a dialog box will pop up indicating their selected time range is greater than max allowed.
+
+![max time dialog](http://i63.tinypic.com/262y8f4.jpg)
