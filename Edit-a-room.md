@@ -1,1 +1,1 @@
-To update or change information about a room this can done under `Configure > Edit room`.
+To update or change information about a room, go to `Configure > Edit room`.
