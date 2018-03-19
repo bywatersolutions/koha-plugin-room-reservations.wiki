@@ -1,0 +1,1 @@
+To update or change information about a room this can done under `Configure > Edit room`.
