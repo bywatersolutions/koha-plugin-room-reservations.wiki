@@ -1,0 +1,1 @@
+To delete room equipment go to `Configure > Delete room equipment`, select the equipment to remove, click the **Delete** button, and confirm by clicking OK in the popup dialog.
